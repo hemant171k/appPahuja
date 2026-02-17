@@ -1,0 +1,32 @@
+[20-Apr-2025 19:50:25 Asia/Calcutta] PHP Notice:  Undefined variable: conn in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 112
+[20-Apr-2025 19:50:25 Asia/Calcutta] PHP Fatal error:  Call to a member function prepare() on null in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 112
+[20-Apr-2025 19:55:27 Asia/Calcutta] PHP Notice:  Undefined variable: conn in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 112
+[20-Apr-2025 19:55:27 Asia/Calcutta] PHP Fatal error:  Call to a member function prepare() on null in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 112
+[20-Apr-2025 19:58:27 Asia/Calcutta] PHP Notice:  Undefined variable: conn in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 113
+[20-Apr-2025 19:58:27 Asia/Calcutta] PHP Fatal error:  Call to a member function prepare() on null in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 113
+[20-Apr-2025 20:00:03 Asia/Calcutta] PHP Notice:  Undefined variable: conn in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 114
+[20-Apr-2025 20:00:03 Asia/Calcutta] PHP Fatal error:  Call to a member function prepare() on null in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 114
+[20-Apr-2025 20:01:03 Asia/Calcutta] PHP Fatal error:  Call to a member function bind_param() on boolean in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 116
+[26-Jul-2025 07:25:30 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:32 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:33 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:34 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:35 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:36 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:36 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:36 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:36 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:36 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:37 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:38 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:39 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:39 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:39 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:39 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:40 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:25:40 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 07:26:40 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 680
+[26-Jul-2025 12:57:57 Asia/Calcutta] PHP Warning:  mysqli_stmt::bind_param(): Number of elements in type definition string doesn't match number of bind variables in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 670
+[26-Jul-2025 07:34:15 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 685
+[26-Jul-2025 07:34:21 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 685
+[26-Jul-2025 13:06:23 Asia/Calcutta] PHP Fatal error:  Cannot pass parameter 2 by reference in /home/nanfi8ew5nfq/public_html/test/rd_farms.php on line 679
